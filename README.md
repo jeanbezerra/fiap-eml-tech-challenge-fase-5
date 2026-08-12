@@ -102,6 +102,27 @@ Como demonstração de consumo em um sistema de negócio, o projeto também poss
 Java de simulação de CRM. Os requisitos, premissas, modelo PostgreSQL normalizado e comandos
 estão em [CRM Simulator](CRM_README.md).
 
+## Arquitetura Local
+
+A demonstração roda integralmente no Podman Compose. A pessoa operadora entra pelo CRM Web;
+o Nginx encaminha as operações para a API Java, que preserva oportunidades, recomendações,
+feedbacks e configurações no PostgreSQL. Quando uma decisão é solicitada, a API Java chama o
+motor FastAPI, que seleciona a política com OpenFeature/flagd e usa os artefatos produzidos
+pelo pipeline. Airflow organiza a execução de M1–M4, MLflow registra os experimentos e a
+stack Grafana reúne métricas, logs, traces e alertas.
+
+A arquitetura foi documentada nos três primeiros níveis do modelo C4:
+
+| Nível | Pergunta respondida | Documento |
+|---|---|---|
+| 1 — Contexto | quem usa a solução e qual problema ela resolve? | [Contexto do sistema](specs/c4/01-contexto.md) |
+| 2 — Contêineres | quais serviços sobem, como se comunicam e onde persistem dados? | [Contêineres](specs/c4/02-conteineres.md) |
+| 3 — Componentes | como CRM Web, CRM API, motor e pipeline são organizados internamente? | [Componentes](specs/c4/03-componentes.md) |
+
+O nível de contêineres também funciona como inventário dos 20 serviços declarados no
+`compose.yaml`, separando a aplicação principal, os jobs efêmeros, o profile opcional do
+Airflow e a observabilidade.
+
 ## O resultado principal
 
 A Regressão Logística atingiu no teste:
