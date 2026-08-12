@@ -375,8 +375,8 @@ serão adicionados após a publicação.
 | Conteúdo | O que será apresentado | Materiais |
 |---|---|---|
 | Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução |  https://youtu.be/2fGWbbBkk4M |
-| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | [Roteiro para NotebookLM](specs/videos/02-jornada-ml-notebooklm.md) · YouTube pendente |
-| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | [Roteiro para NotebookLM](specs/videos/03-arquitetura-demonstracao-notebooklm.md) · YouTube pendente |
+| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | https://youtu.be/h0Or0rZDPKg |
+| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | https://youtu.be/4NDINhEUbX4 |
 
 ### Apresentação do projeto
 
