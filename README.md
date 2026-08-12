@@ -372,11 +372,11 @@ serão adicionados após a publicação.
 
 ### Vídeos produzidos com NotebookLM
 
-| Conteúdo | O que será apresentado | Link |
+| Conteúdo | O que será apresentado | Materiais |
 |---|---|---|
-| Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução | Pendente de publicação no YouTube |
-| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | Pendente de publicação no YouTube |
-| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | Pendente de publicação no YouTube |
+| Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução |  https://youtu.be/2fGWbbBkk4M |
+| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | [Roteiro para NotebookLM](specs/videos/02-jornada-ml-notebooklm.md) · YouTube pendente |
+| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | [Roteiro para NotebookLM](specs/videos/03-arquitetura-demonstracao-notebooklm.md) · YouTube pendente |
 
 ### Apresentação do projeto
 
