@@ -364,6 +364,26 @@ observability/       configuração e runbook da stack local
 Consulte o [changelog](CHANGELOG.md) para o histórico consolidado das features e o
 [runbook de observabilidade](observability/README.md) para diagnóstico e operação.
 
+## Vídeos e apresentação
+
+Esta seção reunirá os conteúdos audiovisuais usados para contar a história do projeto. Os
+vídeos de apoio serão produzidos com o Google NotebookLM e publicados no YouTube; os links
+serão adicionados após a publicação.
+
+### Vídeos produzidos com NotebookLM
+
+| Conteúdo | O que será apresentado | Link |
+|---|---|---|
+| Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução | Pendente de publicação no YouTube |
+| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | Pendente de publicação no YouTube |
+| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | Pendente de publicação no YouTube |
+
+### Apresentação do projeto
+
+| Apresentador | Conteúdo | Link |
+|---|---|---|
+| Jean Carlos Bezerra Macena da Silva | apresentação principal do Datathon e demonstração da solução | Pendente de publicação |
+
 ## Demo Day
 
 O roteiro recomendado para os cinco minutos é:
@@ -375,4 +395,5 @@ O roteiro recomendado para os cinco minutos é:
 5. API gerando uma recomendação;
 6. Airflow, MLflow e observabilidade.
 
-**Vídeo final:** pendente de gravação e publicação pelo Grupo 101.
+Os links da gravação e dos materiais utilizados serão mantidos na seção
+[Vídeos e apresentação](#vídeos-e-apresentação).
