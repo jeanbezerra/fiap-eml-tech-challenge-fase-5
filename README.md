@@ -6,10 +6,10 @@
 
 ## Equipe responsável
 
-- Jean Carlos Bezerra Macena da Silva
-- Sofia Couto Freitas
-- Gabriel Lucas Mendes Comenale
-- Veronica Nunes Garcia
+- Jean Carlos Bezerra Macena da Silva - RM367282
+- Sofia Couto Freitas - RM369009
+- Gabriel Lucas Mendes Comenale - RM367075
+- Veronica Nunes Garcia - RM367804
 
 As decisões de negócio, implementação e risco são responsabilidade do Grupo 101. Uma
 política candidata só pode ser promovida após revisão humana por uma pessoa diferente de
@@ -374,26 +374,12 @@ serão adicionados após a publicação.
 
 | Conteúdo | O que será apresentado | Materiais |
 |---|---|---|
-| Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução |  https://youtu.be/2fGWbbBkk4M |
-| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | https://youtu.be/h0Or0rZDPKg |
-| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | https://youtu.be/4NDINhEUbX4 |
+| Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução |  [Youtube](https://youtu.be/2fGWbbBkk4M) |
+| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | [Youtube](https://youtu.be/h0Or0rZDPKg) |
+| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | [Youtube](https://youtu.be/4NDINhEUbX4) |
 
 ### Apresentação do projeto
 
 | Apresentador | Conteúdo | Link |
 |---|---|---|
-| Jean Carlos Bezerra Macena da Silva | apresentação principal do Datathon e demonstração da solução | Pendente de publicação |
-
-## Demo Day
-
-O roteiro recomendado para os cinco minutos é:
-
-1. problema e decisão de canal;
-2. base, tradução e remoção do vazamento;
-3. baseline versus Thompson Sampling;
-4. resultado, cobertura e limitação causal;
-5. API gerando uma recomendação;
-6. Airflow, MLflow e observabilidade.
-
-Os links da gravação e dos materiais utilizados serão mantidos na seção
-[Vídeos e apresentação](#vídeos-e-apresentação).
+| Jean Carlos Bezerra Macena da Silva | apresentação principal do Datathon e demonstração da solução | [Youtube](https://youtu.be/ygTVxGUoV4M) |
