@@ -6,10 +6,10 @@
 
 ## Equipe responsável
 
-- Jean Carlos Bezerra Macena da Silva
-- Sofia Couto Freitas
-- Gabriel Lucas Mendes Comenale
-- Veronica Nunes Garcia
+- Jean Carlos Bezerra Macena da Silva - RM367282
+- Sofia Couto Freitas - RM369009
+- Gabriel Lucas Mendes Comenale - RM367075
+- Veronica Nunes Garcia - RM367804
 
 As decisões de negócio, implementação e risco são responsabilidade do Grupo 101. Uma
 política candidata só pode ser promovida após revisão humana por uma pessoa diferente de
@@ -101,6 +101,27 @@ flowchart LR
 Como demonstração de consumo em um sistema de negócio, o projeto também possui uma API
 Java de simulação de CRM. Os requisitos, premissas, modelo PostgreSQL normalizado e comandos
 estão em [CRM Simulator](CRM_README.md).
+
+## Arquitetura Local
+
+A demonstração roda integralmente no Podman Compose. A pessoa operadora entra pelo CRM Web;
+o Nginx encaminha as operações para a API Java, que preserva oportunidades, recomendações,
+feedbacks e configurações no PostgreSQL. Quando uma decisão é solicitada, a API Java chama o
+motor FastAPI, que seleciona a política com OpenFeature/flagd e usa os artefatos produzidos
+pelo pipeline. Airflow organiza a execução de M1–M4, MLflow registra os experimentos e a
+stack Grafana reúne métricas, logs, traces e alertas.
+
+A arquitetura foi documentada nos três primeiros níveis do modelo C4:
+
+| Nível | Pergunta respondida | Documento |
+|---|---|---|
+| 1 — Contexto | quem usa a solução e qual problema ela resolve? | [Contexto do sistema](specs/c4/01-contexto.md) |
+| 2 — Contêineres | quais serviços sobem, como se comunicam e onde persistem dados? | [Contêineres](specs/c4/02-conteineres.md) |
+| 3 — Componentes | como CRM Web, CRM API, motor e pipeline são organizados internamente? | [Componentes](specs/c4/03-componentes.md) |
+
+O nível de contêineres também funciona como inventário dos 20 serviços declarados no
+`compose.yaml`, separando a aplicação principal, os jobs efêmeros, o profile opcional do
+Airflow e a observabilidade.
 
 ## O resultado principal
 
@@ -343,15 +364,22 @@ observability/       configuração e runbook da stack local
 Consulte o [changelog](CHANGELOG.md) para o histórico consolidado das features e o
 [runbook de observabilidade](observability/README.md) para diagnóstico e operação.
 
-## Demo Day
+## Vídeos e apresentação
 
-O roteiro recomendado para os cinco minutos é:
+Esta seção reunirá os conteúdos audiovisuais usados para contar a história do projeto. Os
+vídeos de apoio serão produzidos com o Google NotebookLM e publicados no YouTube; os links
+serão adicionados após a publicação.
 
-1. problema e decisão de canal;
-2. base, tradução e remoção do vazamento;
-3. baseline versus Thompson Sampling;
-4. resultado, cobertura e limitação causal;
-5. API gerando uma recomendação;
-6. Airflow, MLflow e observabilidade.
+### Vídeos produzidos com NotebookLM
 
-**Vídeo final:** pendente de gravação e publicação pelo Grupo 101.
+| Conteúdo | O que será apresentado | Materiais |
+|---|---|---|
+| Visão geral do desafio | problema de negócio, dados utilizados e proposta da solução |  [Youtube](https://youtu.be/2fGWbbBkk4M) |
+| Jornada de Machine Learning | preparação, treinamento, avaliação da política, MLflow e Airflow | [Youtube](https://youtu.be/h0Or0rZDPKg) |
+| Arquitetura e demonstração | arquitetura C4, CRM, recomendação, feedback e observabilidade | [Youtube](https://youtu.be/4NDINhEUbX4) |
+
+### Apresentação do projeto
+
+| Apresentador | Conteúdo | Link |
+|---|---|---|
+| Jean Carlos Bezerra Macena da Silva | apresentação principal do Datathon e demonstração da solução | [Youtube](https://youtu.be/ygTVxGUoV4M) |

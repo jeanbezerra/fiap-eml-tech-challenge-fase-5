@@ -1,5 +1,5 @@
 {
-  "run_id": "bf1b3224ff4d404aa29ddf8c77bc8f0c",
+  "run_id": "eb08a6db101648e18699b4c4d0c0cbb3",
   "experiment_id": "2",
   "tracking_uri": "http://mlflow:5000",
   "run_name": "segmented-thompson-replay-v1-1"
